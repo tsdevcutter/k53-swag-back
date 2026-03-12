@@ -1,0 +1,261 @@
+{
+  "category": "Rules of the Road",
+  "questions": [
+    {
+      "id": 1,
+      "text": "What is the most important rule of the road in South Africa?",
+      "options": [
+        "Keep to the left side of the road as far as is safe",
+        "Do not exceed the speed limit",
+        "Always be courteous to other road users"
+      ],
+      "correctAnswer": "Keep to the left side of the road as far as is safe"
+    },
+    {
+      "id": 2,
+      "text": "Unless otherwise shown by a sign, the general speed limit in a town or city is:",
+      "options": ["40 km/h", "60 km/h", "80 km/h"],
+      "correctAnswer": "60 km/h"
+    },
+    {
+      "id": 3,
+      "text": "You may not obtain a learner's license if:",
+      "options": [
+        "You already have a license for the same vehicle class",
+        "You are older than 65 years",
+        "You do not own a vehicle"
+      ],
+      "correctAnswer": "You already have a license for the same vehicle class"
+    },
+    {
+      "id": 4,
+      "text": "A safe following distance is when the vehicle in front stops suddenly, you can:",
+      "options": [
+        "Swerve and pass it",
+        "Stop without swerving",
+        "Apply your handbrake immediately"
+      ],
+      "correctAnswer": "Stop without swerving"
+    },
+    {
+      "id": 5,
+      "text": "What is the maximum distance your vehicle's dim lights may shine in front of you?",
+      "options": ["45 m", "100 m", "150 m"],
+      "correctAnswer": "45 m"
+    },
+    {
+      "id": 6,
+      "text": "When are you allowed to drive on the right-hand side of a road with traffic in both directions?",
+      "options": [
+        "When you are in a hurry",
+        "When a traffic officer directs you to do so",
+        "When there are no other vehicles visible"
+      ],
+      "correctAnswer": "When a traffic officer directs you to do so"
+    },
+    {
+      "id": 7,
+      "text": "The last action you must take before moving to another lane is to:",
+      "options": [
+        "Switch on your indicator",
+        "Look in the rear-view mirror",
+        "Check the blind spot"
+      ],
+      "correctAnswer": "Check the blind spot"
+    },
+    {
+      "id": 8,
+      "text": "You may not drive in reverse for more than:",
+      "options": [
+        "50 m",
+        "100 m",
+        "As far as is safe and necessary"
+      ],
+      "correctAnswer": "As far as is safe and necessary"
+    },
+    {
+      "id": 9,
+      "text": "The fastest speed at which you may tow a vehicle with a rope is:",
+      "options": ["30 km/h", "45 km/h", "60 km/h"],
+      "correctAnswer": "30 km/h"
+    },
+    {
+      "id": 10,
+      "text": "A vehicle with brakes that are not in good working order must be towed with:",
+      "options": ["A rope", "A tow-bar", "A chain"],
+      "correctAnswer": "A tow-bar"
+    },
+    {
+      "id": 11,
+      "text": "You are not allowed to stop your vehicle:",
+      "options": [
+        "Next to an obstruction in the road",
+        "On the left-hand side of the road",
+        "At a designated parking bay"
+      ],
+      "correctAnswer": "Next to an obstruction in the road"
+    },
+    {
+      "id": 12,
+      "text": "When involved in an accident where a person is killed or injured, you must:",
+      "options": [
+        "Drive to the nearest police station immediately",
+        "Stop the vehicle and see if you can help",
+        "Wait for your insurance company to arrive"
+      ],
+      "correctAnswer": "Stop the vehicle and see if you can help"
+    },
+    {
+      "id": 13,
+      "text": "You may pass another vehicle on the left-hand side if:",
+      "options": [
+        "The vehicle is turning right and the road is wide enough without driving on the shoulder",
+        "You want to get home faster",
+        "The vehicle is driving too slowly"
+      ],
+      "correctAnswer": "The vehicle is turning right and the road is wide enough without driving on the shoulder"
+    },
+    {
+      "id": 14,
+      "text": "Your vehicle's headlights must be switched on:",
+      "options": [
+        "Only when it is pitch black",
+        "From sunset to sunrise or when visibility is less than 150 m",
+        "Only when you are on a freeway"
+      ],
+      "correctAnswer": "From sunset to sunrise or when visibility is less than 150 m"
+    },
+    {
+      "id": 15,
+      "text": "A flashing red traffic light means:",
+      "options": [
+        "You must stop and wait for it to turn green",
+        "The light is out of order",
+        "Stop and go only if it is safe to do so (treat as a Stop sign)"
+      ],
+      "correctAnswer": "Stop and go only if it is safe to do so (treat as a Stop sign)"
+    },
+    {
+      "id": 16,
+      "text": "You may not park your vehicle:",
+      "options": [
+        "Within 5 m of a fire hydrant",
+        "On a one-way road",
+        "Under a bridge"
+      ],
+      "correctAnswer": "Within 5 m of a fire hydrant"
+    },
+    {
+      "id": 17,
+      "text": "What is the general speed limit for a car on a freeway?",
+      "options": ["100 km/h", "110 km/h", "120 km/h"],
+      "correctAnswer": "120 km/h"
+    },
+    {
+      "id": 18,
+      "text": "When intending to turn, the signal must be given:",
+      "options": [
+        "At the moment you turn the wheel",
+        "In good time to warn other road users",
+        "Only if there are other cars behind you"
+      ],
+      "correctAnswer": "In good time to warn other road users"
+    },
+    {
+      "id": 19,
+      "text": "At a four-way stop, which vehicle has the right of way?",
+      "options": [
+        "The vehicle that arrived first",
+        "The vehicle on the right",
+        "The largest vehicle"
+      ],
+      "correctAnswer": "The vehicle that arrived first"
+    },
+    {
+      "id": 20,
+      "text": "You may not park on a public road where the road is less than:",
+      "options": ["3 m wide", "5.5 m wide", "9 m wide"],
+      "correctAnswer": "5.5 m wide"
+    },
+    {
+      "id": 21,
+      "text": "The maximum distance two vehicles being towed can be apart is:",
+      "options": ["2 m", "3.5 m", "5 m"],
+      "correctAnswer": "3.5 m"
+    },
+    {
+      "id": 22,
+      "text": "You may drive on the shoulder (yellow line) of a single-lane road to let a vehicle pass:",
+      "options": [
+        "Only during daytime and when you can see clearly for 150 m",
+        "At any time if you are feeling helpful",
+        "Only on Sundays"
+      ],
+      "correctAnswer": "Only during daytime and when you can see clearly for 150 m"
+    },
+    {
+      "id": 23,
+      "text": "When must you carry your driver's license?",
+      "options": [
+        "Only when going on a long trip",
+        "At all times when driving a vehicle",
+        "Only if you have an old car"
+      ],
+      "correctAnswer": "At all times when driving a vehicle"
+    },
+    {
+      "id": 24,
+      "text": "A hooter may only be used to:",
+      "options": [
+        "Greet friends",
+        "In the interest of safety",
+        "Express anger at another driver"
+      ],
+      "correctAnswer": "In the interest of safety"
+    },
+    {
+      "id": 25,
+      "text": "Which of the following is true about a passenger in a car?",
+      "options": [
+        "They don't need to wear seatbelts in the back",
+        "The driver must ensure all children wear a seatbelt/restraint",
+        "They can sit on the driver's lap if there are no seats"
+      ],
+      "correctAnswer": "The driver must ensure all children wear a seatbelt/restraint"
+    },
+    {
+      "id": 26,
+      "text": "You may not leave your vehicle unattended while:",
+      "options": [
+        "The engine is running",
+        "The doors are unlocked",
+        "The radio is playing"
+      ],
+      "correctAnswer": "The engine is running"
+    },
+    {
+      "id": 27,
+      "text": "A safe following distance behind a vehicle in wet conditions is:",
+      "options": ["2 seconds", "4 seconds", "6 seconds"],
+      "correctAnswer": "4 seconds"
+    },
+    {
+      "id": 28,
+      "text": "When entering a traffic circle, you must yield to traffic coming from:",
+      "options": ["The left", "The right", "Behind you"],
+      "correctAnswer": "The right"
+    },
+    {
+      "id": 29,
+      "text": "If your vehicle breaks down, you must place a triangle at least how far behind it?",
+      "options": ["15 m", "45 m", "100 m"],
+      "correctAnswer": "45 m"
+    },
+    {
+      "id": 30,
+      "text": "The tread depth of your tyres must be at least:",
+      "options": ["0.5 mm", "1 mm", "1.6 mm"],
+      "correctAnswer": "1 mm"
+    }
+  ]
+}

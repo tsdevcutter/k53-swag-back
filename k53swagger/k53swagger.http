@@ -1,0 +1,6 @@
+@k53swagger_HostAddress = http://localhost:5058
+
+GET {{k53swagger_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

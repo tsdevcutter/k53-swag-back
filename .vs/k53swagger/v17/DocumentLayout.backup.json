@@ -1,0 +1,71 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\User\\Documents\\dotNet\\k53swagger\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{295976D1-D7E4-49AE-AC6B-BCAF868BFC73}|k53swagger\\k53swagger.csproj|c:\\users\\user\\documents\\dotnet\\k53swagger\\k53swagger\\controllers\\roadrulescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{295976D1-D7E4-49AE-AC6B-BCAF868BFC73}|k53swagger\\k53swagger.csproj|solutionrelative:k53swagger\\controllers\\roadrulescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{295976D1-D7E4-49AE-AC6B-BCAF868BFC73}|k53swagger\\k53swagger.csproj|c:\\users\\user\\documents\\dotnet\\k53swagger\\k53swagger\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{295976D1-D7E4-49AE-AC6B-BCAF868BFC73}|k53swagger\\k53swagger.csproj|solutionrelative:k53swagger\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{295976D1-D7E4-49AE-AC6B-BCAF868BFC73}|k53swagger\\k53swagger.csproj|c:\\users\\user\\documents\\dotnet\\k53swagger\\k53swagger\\models\\roadrule.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{295976D1-D7E4-49AE-AC6B-BCAF868BFC73}|k53swagger\\k53swagger.csproj|solutionrelative:k53swagger\\models\\roadrule.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Documents\\dotNet\\k53swagger\\k53swagger\\Program.cs",
+              "RelativeDocumentMoniker": "k53swagger\\Program.cs",
+              "ToolTip": "C:\\Users\\User\\Documents\\dotNet\\k53swagger\\k53swagger\\Program.cs",
+              "RelativeToolTip": "k53swagger\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-08T04:31:31.272Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "RoadRulesController.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Documents\\dotNet\\k53swagger\\k53swagger\\Controllers\\RoadRulesController.cs",
+              "RelativeDocumentMoniker": "k53swagger\\Controllers\\RoadRulesController.cs",
+              "ToolTip": "C:\\Users\\User\\Documents\\dotNet\\k53swagger\\k53swagger\\Controllers\\RoadRulesController.cs",
+              "RelativeToolTip": "k53swagger\\Controllers\\RoadRulesController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAADAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-08T04:29:52.172Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "RoadRule.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Documents\\dotNet\\k53swagger\\k53swagger\\Models\\RoadRule.cs",
+              "RelativeDocumentMoniker": "k53swagger\\Models\\RoadRule.cs",
+              "ToolTip": "C:\\Users\\User\\Documents\\dotNet\\k53swagger\\k53swagger\\Models\\RoadRule.cs",
+              "RelativeToolTip": "k53swagger\\Models\\RoadRule.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-08T04:28:02.177Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
